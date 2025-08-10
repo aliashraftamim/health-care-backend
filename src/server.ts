@@ -7,7 +7,6 @@ const main = async () => {
   const server: Server = app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
   });
-  
 };
 
 main();
